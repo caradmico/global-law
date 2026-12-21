@@ -1,4 +1,4 @@
-> **About this fork (caradmico/global-law).** What it does today: it's an unmodified mirror of upstream lexifina/global-law, with every upstream jurisdiction's law as git history, tools/mcp_server.py for AI queries, and the US Code titles upstream covers. The UCMJ (10 U.S.C. ch. 47) is not here yet. It's planned as caradmico/ucmj-history (ticket t_f16a2c9f9b61), and this note will be updated when it lands. Credit: upstream content is CC0, and its commit structure is CC BY 4.0.
+> **About this fork (caradmico/global-law).** As of December 2026, this repository is an unmodified mirror of upstream `lexifina/global-law` containing the git history of every upstream jurisdiction's laws alongside a CLI tool (`tools/law.py`), an MCP server for AI queries (`tools/mcp_server.py`), and corpus scripts (`tools/build.py` and `tools/check_corpus.py`). U.S. Code coverage is limited to upstream titles (Titles 1, 3, 4, 9, 11, 13, 17, 35, and 39), so Title 10 / UCMJ (10 U.S.C. ch. 47) is not included. Credit: the upstream repository is CC0, and individual corpus repositories keep their own terms (e.g., CC BY 4.0 for the U.S. Code history arrangement).
 
 # Git for Global Law
 
